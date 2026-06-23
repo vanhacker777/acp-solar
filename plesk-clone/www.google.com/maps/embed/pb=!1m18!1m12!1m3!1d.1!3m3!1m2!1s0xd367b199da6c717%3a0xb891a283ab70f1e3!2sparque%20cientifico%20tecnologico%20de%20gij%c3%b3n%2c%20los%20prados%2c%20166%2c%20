@@ -1,0 +1,27 @@
+<!DOCTYPE html><html><head>
+    <style type="text/css">
+      html, body, #mapDiv {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="mapDiv"></div>
+      
+    <script nonce="xlVwAPOId8q6aITJlo3ujg">
+      function onEmbedLoad() {
+        initEmbed([null,null,null,null,null,[[[2,"spotlit",null,null,null,null,null,[null,null,null,null,null,null,null,null,null,null,11,null,[null,null,null,null,null,null,null,null,null,null,null,null,null,1]]]],null,null,[[null,null,null,null,null,null,null,null,null,null,null,null,null,[[["952083721184790295","13299589861002506723"],"/g/11bw444bs6",null,[435235331,4238850192],null,null,null,1,null,null,null,null,null,null,"gcid:compound_building"],0,0,null,null,0,null,0]]]],null,["es","es"],[null,null,null,"/maps/api/js/ApplicationService.GetEntityDetails","/maps/embed/upgrade204",null,"/maps/embed/record204"],null,null,null,null,null,null,null,null,"FrI6aqXYLe6tkdUPoKTh2QQ",null,null,null,[[[23143.73991947762,-5.6117104,43.52353309999999],[0,0,0],null,13.10000038146973],null,0,[["0xd367b199da6c717:0xb891a283ab70f1e3","Parque Cientifico Tecnologico de Gijón, Los Prados, 166, Periurbano - Rural, 33203 Gijón, Asturias",[43.52353309999999,-5.6117104]],"Parque Cientifico Tecnologico de Gijón",["Los Prados, 166","Periurbano - Rural","33203 Gijón, Asturias"],null,null,null,null,null,null,null,null,null,"Edificio multiusos","Parque Cientifico Tecnologico de Gijón, Los Prados, 166, Periurbano - Rural, 33203 Gijón, Asturias",null,null,null,null,null,null,null,null,null,null,1,null,null,"ChIJF8emnRl7Ng0R4_Fwq4Oikbg",null,null,"0ahUKEwilu67_4Z2VAxXuVqQEHSBSOEsQ8BcIAigA"]],null,null,null,0,null,null,null,null,null,null,[1]]);
+      }
+      function onApiLoad() {
+        var embed = document.createElement('script');
+        embed.src = "https://maps.gstatic.com/maps-api-v3/embed/js/65/5e/intl/es_ALL/init_embed.js";
+        document.body.appendChild(embed);
+      }
+    </script>
+    <link rel="preload" href="https://maps.gstatic.com/maps-api-v3/embed/js/65/5e/intl/es_ALL/init_embed.js" nonce="xlVwAPOId8q6aITJlo3ujg" as="script">
+    <script src="../../../maps.googleapis.com/maps/api/js/key%3DAIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y%26paint_origin%3D%26libraries%3Dgeometry%2Csearch%26v%3Dweekly%26loading%3Dasync%26language%3Des%26region%3Des%26experimentation%3Dallowed%26callback%3DonApiLoad" nonce="xlVwAPOId8q6aITJlo3ujg" async="" defer=""></script>
+  
+
+</body></html>

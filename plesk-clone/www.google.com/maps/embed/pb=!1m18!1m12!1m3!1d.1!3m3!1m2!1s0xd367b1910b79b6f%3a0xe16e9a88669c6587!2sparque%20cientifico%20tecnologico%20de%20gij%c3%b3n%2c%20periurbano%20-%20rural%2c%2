@@ -1,0 +1,27 @@
+<!DOCTYPE html><html><head>
+    <style type="text/css">
+      html, body, #mapDiv {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="mapDiv"></div>
+      
+    <script nonce="G9iSJqy-GrRfVLfdVyAOeg">
+      function onEmbedLoad() {
+        initEmbed([null,null,null,null,null,[[[2,"spotlit",null,null,null,null,null,[null,null,null,null,null,null,null,null,null,null,11,null,[null,null,null,null,null,null,null,null,null,null,null,null,null,1]]]],null,null,[[null,null,null,null,null,null,null,null,null,null,null,null,null,[[["952083718820305775","16244090816599713159"],"/g/122pwmtf",null,[435225792,4238854297],null,null,null,1,null,null,null,[[435208403,4238828483],[435240622,4238891245]],null,null,"gcid:compound_grounds"],0,0,null,null,0,null,0]]]],null,["es","es"],[null,null,null,"/maps/api/js/ApplicationService.GetEntityDetails","/maps/embed/upgrade204",null,"/maps/embed/record204"],null,null,null,null,null,null,null,null,"3bE6avzzNfelkdUPuNbuuAE",null,null,null,[[[1446.517778484552,-5.6107432,43.52245125],[0,0,0],null,13.10000038146973],null,0,[["0xd367b1910b79b6f:0xe16e9a88669c6587","Parque Cientifico Tecnologico de Gijón, Periurbano - Rural, 33394, Asturias",[43.5225792,-5.6112999]],"Parque Cientifico Tecnologico de Gijón",["Periurbano - Rural","33394","Asturias"],null,null,null,null,null,null,null,null,null,null,"Periurbano - Rural, 33394, Asturias",null,null,null,null,null,null,null,null,null,null,1,null,null,"ChIJb5u3EBl7Ng0Rh2WcZoiabuE",null,null,"0ahUKEwi81p_k4Z2VAxX3UqQEHTirGxcQ8BcIAigA"]],null,null,null,0,null,null,null,null,null,null,[1]]);
+      }
+      function onApiLoad() {
+        var embed = document.createElement('script');
+        embed.src = "https://maps.gstatic.com/maps-api-v3/embed/js/65/5e/intl/es_ALL/init_embed.js";
+        document.body.appendChild(embed);
+      }
+    </script>
+    <link rel="preload" href="https://maps.gstatic.com/maps-api-v3/embed/js/65/5e/intl/es_ALL/init_embed.js" nonce="G9iSJqy-GrRfVLfdVyAOeg" as="script">
+    <script src="../../../maps.googleapis.com/maps/api/js/key%3DAIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y%26paint_origin%3D%26libraries%3Dgeometry%2Csearch%26v%3Dweekly%26loading%3Dasync%26language%3Des%26region%3Des%26experimentation%3Dallowed%26callback%3DonApiLoad" nonce="G9iSJqy-GrRfVLfdVyAOeg" async="" defer=""></script>
+  
+
+</body></html>
